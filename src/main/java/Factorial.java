@@ -1,5 +1,3 @@
-package com.lab.java25;
-
 import java.util.Scanner;
 
 public class Factorial {
@@ -26,5 +24,7 @@ public class Factorial {
             long resultado = factorial(numero);
             System.out.println("El factorial de " + numero + " es: " + resultado);
         }
+
+        System.out.println("Segundo mensaje: estoy en la rama develop.");
     }
 }
